@@ -23,7 +23,8 @@ function MatchesTable(props) {
             <table className="table table-striped">
                 <thead>
                 <tr>
-                    <th>ID</th>
+                    <th>Num</th>
+                    <th>Round</th>
                     <th>Date</th>
                     <th>Home Team</th>
                     <th>Visiting Team</th>
@@ -36,7 +37,8 @@ function MatchesTable(props) {
                 <tbody>
                 {matches.map((match, index) => (
                     <tr key={index}>
-                        <td>{match.id}</td>
+                        <td>{index+1}</td>
+                        <td>{match.roundNum}</td>
                         <td>{(match.date)}</td>
                         <td>{match.team1.name}</td>
                         <td>{match.team2.name}</td>
