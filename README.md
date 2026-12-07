@@ -2,7 +2,7 @@
 
 React frontend for a football betting web app. Final project at Ashkelon Academic College (2024).
 
-The frontend was written by Yossi Biton. I worked mainly on the backend and made a few small changes here. The backend is in [league-management-server](https://github.com/hagai10/league-management-server).
+Team project. Most of the frontend was written by Yossi Biton. I wrote some parts of it, mainly the past results table and parts of the live matches, bets and league tables. Mordechai David also wrote some parts. My main work was on the backend, which is in [league-management-server](https://github.com/hagai10/league-management-server).
 
 ## What's in the app
 
