@@ -15,6 +15,7 @@ Team project. Most of the frontend was written by Yosi Biton. I wrote some parts
 ## Tech
 
 - React 18
+- Vite
 - React Router
 - Axios for the API calls
 - Cookies for keeping the user logged in
@@ -28,4 +29,4 @@ npm install
 npm start
 ```
 
-The app opens on `http://localhost:3000`.
+The app opens on `http://localhost:5173`.
