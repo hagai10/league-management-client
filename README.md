@@ -24,6 +24,8 @@ Team project. Most of the frontend was written by Yosi Biton. I wrote some parts
 
 The backend needs to run first on `http://localhost:8080` (see the server repo).
 
+Needs Node 20.19 or newer.
+
 ```
 npm install
 npm start
